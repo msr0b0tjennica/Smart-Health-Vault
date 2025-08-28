@@ -1,0 +1,23 @@
+{
+    "database_type": "sqlite",
+    "users": [
+        {
+            "username": "successful_user",
+            "email": "success@example.com",
+            "password_hash": "success_hash_1",
+            "gender": "female",
+            "age": 40,
+            "DOB": "1984-06-25"
+        },
+        {
+            "username": "error_user",
+            "password_hash": "error_hash_2"
+        },
+        {
+            "username": "another_good_user",
+            "email": "another@example.com",
+            "password_hash": "another_hash_3",
+            "age": 33
+        }
+    ]
+}

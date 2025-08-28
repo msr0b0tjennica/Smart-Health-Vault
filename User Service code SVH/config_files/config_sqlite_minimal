@@ -1,0 +1,10 @@
+{
+  "database_type": "sqlite",
+  "users": [
+    {
+      "username": "eve",
+      "email": "eve@example.com",
+      "password_hash": "hash_eve_min"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+    "database_type": "mongodb",
+    "users": [
+      {
+        "username": "config_mongo_user1",
+        "email": "mongo1@example.com",
+        "password_hash": "hash789",
+        "gender": "female",
+        "age": 45,
+        "DOB": "1979-05-20"
+      },
+      {
+        "username": "config_mongo_user2",
+        "email": "mongo2@example.com",
+        "password_hash": "hashABC",
+        "age": 25,
+        "DOB": "1999-11-30"
+      }
+    ]
+  }

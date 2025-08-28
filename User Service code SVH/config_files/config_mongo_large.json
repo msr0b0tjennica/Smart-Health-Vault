@@ -1,0 +1,32 @@
+{
+    "database_type": "mongodb",
+    "users": [
+      {
+        "username": "susan_adams",
+        "email": "s.adams@corp.net",
+        "password_hash": "susan_hash!@#",
+        "gender": "female",
+        "age": 51,
+        "DOB": "1973-03-10"
+      },
+      {
+        "username": "brian_c",
+        "email": "brian.carter@work.com",
+        "password_hash": "brian_pass_456"
+      },
+      {
+        "username": "olivia_chen",
+        "email": "olivia.chen@email.org",
+        "password_hash": "olivia_chen_secure",
+        "age": 29,
+        "DOB": "1995-12-05"
+      },
+      {
+        "username": "david_rodriguez",
+        "email": "d.rodriguez@example.com",
+        "password_hash": "david_r_hash_789",
+        "gender": "male",
+        "age": 38
+      }
+    ]
+  }

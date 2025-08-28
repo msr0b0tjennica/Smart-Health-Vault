@@ -1,0 +1,20 @@
+{
+    "database_type": "sqlite",
+    "users": [
+        {
+            "username": "test_pilot",
+            "email": "pilot@test.com",
+            "password_hash": "pilot_pass_111",
+            "age": 31,
+            "DOB": "1993-01-01"
+        },
+        {
+            "username": "data_analyst",
+            "email": "analyst@data.org",
+            "password_hash": "analyst_pass_222",
+            "gender": "non-binary",
+            "age": 28,
+            "DOB": "1996-08-14"
+        }
+    ]
+}

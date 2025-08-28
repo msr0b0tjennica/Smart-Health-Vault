@@ -1,0 +1,18 @@
+{
+    "database_type": "sqlite",
+    "users": [
+      {
+        "username": "config_sqlite_user1",
+        "email": "sqlite1@example.com",
+        "password_hash": "hash123",
+        "gender": "male",
+        "age": 30,
+        "DOB": "1994-01-15"
+      },
+      {
+        "username": "config_sqlite_user2",
+        "email": "sqlite2@example.com",
+        "password_hash": "hash456"
+      }
+    ]
+  }
